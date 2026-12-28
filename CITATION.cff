@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this MATLAB study, cite this repository and the input dataset."
+type: software
+authors:
+  - family-names: Afamefuna
+    given-names: Sean Eromosele
+title: Battery storage sizing for a PV-EV-heat-pump household
+url: https://github.com/smksean/bess-pv-ev-heat-pump-sizing

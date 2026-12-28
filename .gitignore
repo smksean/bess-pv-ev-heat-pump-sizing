@@ -1,0 +1,5 @@
+results/*.mat
+*.asv
+*.autosave
+slprj/
+*.slxc
