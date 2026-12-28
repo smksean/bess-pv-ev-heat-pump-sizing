@@ -1,0 +1,7 @@
+Energy rows: 7344
+Complete streams: 7114
+Selected intervals: 6955
+EV events: 855
+Charging sessions: 93
+Heat-pump inconsistencies: 652
+Continuous runs: 113

@@ -1,0 +1,6 @@
+Capacity_kWh,GridImport_kWh,GridImportReduction_pct,PeakGridImport_kW,PeakReduction_pct,PVSelfConsumption_pct,GridExport_kWh,BatteryThroughput_kWh
+0,3693.6,0,10.597,0,72.692,169.98,0
+2.5,3622.8,1.9151,10.597,0,94.382,34.97,205.74
+5,3611.8,2.2135,10.597,0,99.536,2.887,248.85
+7.5,3611.5,2.2224,10.597,0,100,0,252.06
+10,3611.5,2.2224,10.597,0,100,0,252.06
